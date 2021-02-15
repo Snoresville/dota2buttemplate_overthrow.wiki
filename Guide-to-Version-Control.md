@@ -1,7 +1,7 @@
 # Just give me the steps
 - Make a folder that will be your repo
-- Make the folders leading to ``content/dota_addons/`` and make a Junction in that folder, leading to the contents of the addon folder with the similar path
-- Do the same but for ``game/dota_addons/``
+- Make  a Junction in that folder named ``content``, leading to the contents of the addon folder in ``content/dota_addons``
+- Do the same but for ``game`` and ``game/dota_addons/``
 - Using GitHub Desktop, go to "Add a local repository" and select your repo folder, it will initially not be recognised as a repo folder, so go ahead and make it
 
 # What is Version Control?
