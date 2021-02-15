@@ -28,5 +28,10 @@ The Junction folder can be named differently from the folder it is linked to. Fo
 
 ``mklink /J "C:\Users\Snoresville\Desktop\blackmail" "C:\Users\Snoresville\Desktop\a\b\c\Pictures"``
 
-This will create a "folder" named "blackmail" on the Desktop, which when opened, will lead to the contents of "Pictures". Whatever I put in "blackmail", it will be seen in "a\b\c\Pictures", and vice versa. Keep this in mind when exploring other Dota 2 repos that have their content/game folders lead **straight** to the files in their addon folders, this is how they've done it.
+This will create a "folder" named ``blackmail`` on the Desktop, which when opened, will lead to the contents of ``Pictures``. Whatever I put in ``blackmail``, it will be seen in ``a\b\c\Pictures``, and vice versa. Keep this in mind when exploring other Dota 2 repos that have their content/game folders lead **STRAIGHT** to the files in their addon folders, this is how they've done it.
 
+### A good start to version control is making a blank folder, named anything you want.
+
+With this folder, you will keep the Junctions inside of them, allowing your Version Control client to see not only the changes you make in the repository folder (following through Junctions), but also the changes you make to the folders your Junctions link to. 
+
+This also means that you can use your IDE to focus onto the repository folder (I use VSCode) and only see the files of the addon you want to work on, as your Junction links reveal to your IDE.
