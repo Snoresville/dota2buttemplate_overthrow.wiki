@@ -1,0 +1,1 @@
+https://github.com/Snoresville/dota2buttemplate_overthrow/wiki/Differences-between-this-template-and-the-original-Dota-template
