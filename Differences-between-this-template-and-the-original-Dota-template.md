@@ -1,0 +1,3 @@
+Kill limits and time limits are now fundamental winning conditions in the Overthrow version of the template.
+
+Bots are scripted for the Overthrow gamemode! Handly helpers of your work and simulators of your chaos...
