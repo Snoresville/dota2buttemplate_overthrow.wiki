@@ -7,7 +7,7 @@ On the ``content`` side of the repo is mainly the programming you see in Web Dev
 On the ``game`` side of the repo is Lua for pretty much every part of the gameplay, with Key Values (I don't know if the .txt files have any language) making the foundation of what exists and what is defined.
 
 ### What are the differences between this template and the original template (Shokokeks/Raiquia)?
-- Overthrow instead of Dota
+- Overthrow instead of Dota; Massive gameplay change.
 - Kill limits and time limits are now fundamental requirements due to the nature of this game mode.
 - Bots are created for this template, for testing new ideas and simulating players for modders and players alike.
 
