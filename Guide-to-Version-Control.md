@@ -28,7 +28,7 @@ The Junction folder can be named differently from the folder it is linked to. Fo
 
 ``mklink /J "C:\Users\Snoresville\Desktop\blackmail" "C:\Users\Snoresville\Desktop\a\b\c\Pictures"``
 
-This will create a "folder" named ``blackmail`` on the Desktop, which when opened, will lead to the contents of ``Pictures``. Whatever I put in ``blackmail``, it will be seen in ``a\b\c\Pictures``, and vice versa. Keep this in mind when exploring other Dota 2 repos that have their content/game folders lead **STRAIGHT** to the files in their addon folders, this is how they've done it.
+This will create a "folder" named ``blackmail`` on the Desktop, which when opened, will lead to the contents of ``Pictures``. Whatever I put in ``blackmail``, it will be seen in ``a\b\c\Pictures``, and vice versa. Keep this in mind when exploring other Dota 2 repos that have their content/game folders lead **STRAIGHT** to the files in their addon folders; this is how they've done it.
 
 ### A good start to version control is making a blank folder, named anything you want.
 
