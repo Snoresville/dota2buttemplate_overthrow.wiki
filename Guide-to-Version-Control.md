@@ -14,7 +14,7 @@ If you're a Windows user (e.g. Snoresville), you can make a Junction with the Co
 You can easily open Command Prompt in Windows by typing "cmd" in the File Explorer's directory bar:
 ![](https://i.imgur.com/xw6xipq.png)
 
-``mklink /J "<path to ghost folder>" <path to actual folder>"``
+``mklink /J "<path to ghost folder>" "<path to actual folder>"``
 
 The first parameter after ``/J`` is the absolute path to the start of the Junction link, creating a "folder" that when opened, will lead to the contents of the folder you've linked to in the second parameter.
 
