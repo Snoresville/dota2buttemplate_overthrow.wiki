@@ -12,4 +12,4 @@ On the ``game`` side of the repo is Lua for pretty much every part of the gamepl
 - Bots are created for this template, for testing new ideas and simulating players for modders and players alike.
 
 ### What is Mathematica?
-No idea, ask GitHub why they identified this repo as having Mathematica code.
+No idea, ask GitHub why their algorithm thinks that this repo uses Mathematica.
