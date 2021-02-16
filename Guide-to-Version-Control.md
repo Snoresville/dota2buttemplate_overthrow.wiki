@@ -1,9 +1,3 @@
-# Just give me the steps
-- Make a folder that will be your repo
-- Make  a Junction in that folder named ``content``, leading to the contents of the addon folder in ``content/dota_addons``
-- Do the same but for ``game`` and ``game/dota_addons/``
-- Using GitHub Desktop, go to "Add a local repository" and select your repo folder, it will initially not be recognised as a repo folder, so go ahead and make it
-
 # What is Version Control?
 To utilize version control (e.g. GitHub + GitHub Desktop), you'll need to use Junctions to link files from your repo (repository) folder to your addon folders.
 
@@ -35,3 +29,9 @@ This will create a "folder" named ``blackmail`` on the Desktop, which when opene
 With this folder, you will keep the Junctions inside of them, allowing your Version Control client to see not only the changes you make in the repository folder (following through Junctions), but also the changes you make to the folders your Junctions link to. 
 
 This also means that you can use your IDE to focus onto the repository folder (I use VSCode) and only see the files of the addon you want to work on, as your Junction links reveal to your IDE.
+
+# Just give me the steps
+- Make a folder that will be your repo
+- Make  a Junction in that folder named ``content``, leading to the contents of the addon folder in ``content/dota_addons``
+- Do the same but for ``game`` and ``game/dota_addons/``
+- Using GitHub Desktop, go to "Add a local repository" and select your repo folder, it will initially not be recognised as a repo folder, so go ahead and make it
