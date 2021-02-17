@@ -5,7 +5,7 @@ Due to the limits of GitHub, files greater than 100MB cannot be uploaded to onli
 - lockjaw_normal.psd
 - Redownload link: https://github.com/dota2unofficial/overthrow2/tree/master/content/materials/models/courier/lockjaw
 
-For some reason, these textures are the heaviest files in this custom game, so large in fact that you can't even do regular Version Control with the original Overthrow. For the most part, you'll be fine if these textures were out of your addon, removing the need to upload large files and save almost 300MB of disk space on your computer. If this flying courier's red texture irks you after you've thrown it away, then you can copy the textures back to upload by going into the original Overthrow files and browsing through ``content\dota_addons\overthrow\materials\models\courier\lockjaw``.
+For some reason, these textures are the heaviest files in this custom game, so large in fact that you can't even do regular Version Control with the original Overthrow. For the most part, you'll be fine if these textures were out of your addon, removing the need to upload large files and save almost 300MB of disk space on your computer. If this flying courier's red texture irks you after you've thrown the original textures away, then you can copy the textures back to upload by going into the original Overthrow files and browsing through ``content\dota_addons\overthrow\materials\models\courier\lockjaw``.
 
 Alternatively, you may have deleted the original Overthrow files in favour of this version of Overthrow, which is a nice gesture, but I hope that either your internet is good enough to download it back, or you have the patience to drudge through downloading 300MB of files again.
 
